@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+    <label for="marks">ENTER MARKS</label>
+    <input type="text" id="marks" name="marks" placeholder="Enter your marks">
+    </form>
+<button onclick="myCalculation()">GRADE</button>
+
+<p id="result"></p>
+<script>
+    function myCalculation(){
+       let x = document.getElementById("marks").value;
+      // parseInt (x,10);
+       if(x >= 0 && x <= 39){
+        document.getElementById("result").innerHTML = "E";
+       }
+       else if(x >= 40 && x <= 49){
+        document.getElementById("result").innerHTML = "D";
+       }
+       else if(x >=50 && x <= 59){
+        document.getElementById("result").innerHTML = "C";
+
+       }
+       else if(x >= 60 && x <= 69){
+        document.getElementById("result").innerHTML = "B";
+    
+       }
+       else{
+        document.getElementById("result").innerHTML = "A";
+       }
+
+    }
+    
+</script>
+</body>
+</html>

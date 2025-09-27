@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Displaying Objects</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script>
+        //creating an object
+        const person = {
+            name:"John",
+            age: 30,
+            id: 686503387
+
+        };
+        //creating a text
+        let text="";
+        //looping through the object
+        for(let x in person){  // x will take the value of each property in the object one at a time
+            text += person[x] + " ";
+        };
+        document.getElementById("demo").innerHTML = text;
+    </script>
+    
+</body>
+</html>

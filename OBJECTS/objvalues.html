@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object.values</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script>
+        // creating an object
+        const person = {
+            name: "John",
+            age: 30,
+            id: 686503387
+        };
+
+        // creating an array
+        const myarray = Object.values(person);
+        // displaying the array
+        document.getElementById("demo").innerHTML = myarray;
+    </script>
+    
+</body>
+</html>

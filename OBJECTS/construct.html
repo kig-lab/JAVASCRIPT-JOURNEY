@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Constructor Example</title>
+</head>
+<body>
+    <h1>JavaScript Constructor Example</h1>
+    <script>
+        // Constructor function
+        function Person(name, age) {
+            this.name = name;
+            this.age = age;
+            this.greet = function() {
+                return `Hello, my name is ${this.name} and I am ${this.age} years old.`;
+            };
+        }
+
+        // Create an object
+        const person1 = new Person("Alice", 25);
+
+        // Display the result
+        console.log(person1.greet());
+    </script>
+</body>
+</html>
